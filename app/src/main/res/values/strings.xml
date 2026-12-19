@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Whisper Bubble</string>
+    <string name="accessibility_label">Whisper Bubble text insertion</string>
+    <string name="accessibility_description">Lets Whisper Bubble type your dictated text into the text field you are using, and show the bubble only while a text field is focused. It reads the focused field only to insert text at the cursor, and nothing from your screen is stored or sent anywhere.</string>
+</resources>
